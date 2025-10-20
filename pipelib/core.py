@@ -21,8 +21,9 @@ class Dataset:
 
     def repeat(self):
         def f(dataset):
-            while True:
-                yield from dataset
+            """TODO: Implement this function"""
+            for item in dataset:
+                yield map_func(item)
         return PipelinedDataset(self, f)
 
     def batch(self, batch_size):
