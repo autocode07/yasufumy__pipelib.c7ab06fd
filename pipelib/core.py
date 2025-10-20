@@ -136,7 +136,7 @@ class _Repeated:
         self._kwargs = kwargs
 
     def __iter__(self):
-        return self._generator(*self._args, **self._kwargs)
+        yield from self._dataset
 
 
 class TextDataset(Dataset):
