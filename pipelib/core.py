@@ -8,10 +8,8 @@ import pipelib
 
 class Dataset:
     def __init__(self, dataset):
-        if isinstance(dataset, pipelib.Dataset):
-            self._dataset = dataset._dataset
-        else:
-            self._dataset = dataset
+        """TODO: Implement this function"""
+        self._dataset = dataset
 
     def __iter__(self):
         yield from self._dataset
