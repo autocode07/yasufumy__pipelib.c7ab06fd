@@ -101,11 +101,11 @@ class _NestedFunc:
         self._func = func
 
     def _flatten_func(self, func):
+        """TODO: Implement this function"""
         if isinstance(func, _NestedFunc):
-            yield from self._flatten_func(func._prev_func)
-            yield from self._flatten_func(func._func)
+            return self._flatten_func(func._prev_func) + [func._func]
         else:
-            yield func
+            return [func]
 
     def __call__(self, dataset):
         for func in self._flatten_func(self):
