@@ -44,6 +44,7 @@ class Dataset:
 
     def map(self, map_func):
         def f(dataset):
+            """TODO: Implement this function"""
             return map(map_func, dataset)
         return PipelinedDataset(self, f)
 
